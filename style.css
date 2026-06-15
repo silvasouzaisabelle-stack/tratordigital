@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom, #81c784, #c8e6c9);
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  border: 3px solid #2e7d32;
+  border-radius: 10px;
+}
